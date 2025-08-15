@@ -11,7 +11,9 @@ authors = [
   { name = 'Tim Parenti', email = 'timparenti@gmail.com' }
 ]
 requires-python = '>=3.11'
-dependencies = []
+dependencies = [
+  'icalendar ~= 6.3.1' # https://github.com/collective/icalendar
+]
 
 [project.urls]
 repository = "https://github.com/timparenti/calcombine"
