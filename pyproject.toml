@@ -1,0 +1,20 @@
+[build-system]
+requires = ['setuptools']
+build-backend = 'setuptools.build_meta'
+
+[project]
+name = 'calcombine'
+version = '0.0.1'
+description = "iCalendar file combiner"
+readme = "README.md"
+authors = [
+  { name = 'Tim Parenti', email = 'timparenti@gmail.com' }
+]
+requires-python = '>=3.11'
+dependencies = []
+
+[project.urls]
+repository = "https://github.com/timparenti/calcombine"
+
+[tool.setuptools]
+# Use automatic discovery

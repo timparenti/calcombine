@@ -1,0 +1,10 @@
+__pycache__
+build
+cache
+dist
+log
+output
+.venv
+*.egg-info
+*.pyc
+*.swp
